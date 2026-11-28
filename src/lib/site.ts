@@ -27,7 +27,7 @@ export const faqs = [
   },
 ];
 export const facts = [
-  { value: "100", unit: "%", label: "ライバー報酬の|還元率", mark: true },
+  { value: "90", unit: "%", label: "ライバー報酬の|還元率", mark: true },
   { value: "0", unit: "円", label: "初期費用・|契約料" },
   { value: "Pococha", label: "に特化した|ライバー事務所" },
   { value: "LINE", label: "で、気軽に|相談できる" },
